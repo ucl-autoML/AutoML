@@ -409,7 +409,3 @@ For the multi-dataset workflow, verify that:
 ### Dependency installation failures
 
 The project uses older pinned dependencies. Try Python 3.8 with Conda, or create an environment matching the versions listed in `requirements.txt`.
-
-## License
-
-No license is currently provided. Add a license before distributing or reusing this project.
